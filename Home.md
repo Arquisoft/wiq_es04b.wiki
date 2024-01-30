@@ -3,7 +3,7 @@
 * Daniel Alvarez Blanco 
 * Pelayo Rojas Iñigo
 * Álvaro Arias Martínez De vera
-* Ricardo Díaz Muñez
+* Ricardo Díaz Núñez
 * Roberto Peña Goy
 ## Trabajo realizado:
 Probar pulls, ramas, requests… Es decir, un testeo general de GitHub.
