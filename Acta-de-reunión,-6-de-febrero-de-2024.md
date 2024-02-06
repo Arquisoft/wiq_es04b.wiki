@@ -12,6 +12,6 @@
 # Revisión de estado de tareas en reuniones anteriores
 
 * [PULL REQUEST CERRADA - Añadir nombres al README](https://github.com/Arquisoft/wiq_es04b/pull/7)
-* [ISSUE CERRADA - Añadir nombres al README](https://github.com/Arquisoft/wiq_es04b/issues/8)
+* [ISSUE CERRADA - Añadir nombres al README](https://github.com/Arquisoft/wiq_es04b/issues/2)
 
 # Breve descripción decisiones tomadas
