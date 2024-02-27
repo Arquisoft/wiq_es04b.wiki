@@ -4,6 +4,7 @@
 * Álvaro Arias Martínez De Vega
 * Ricardo Díaz Núñez
 * Roberto Peña Goy
+* Iker Álvarez Fernández
 # Trabajo realizado:
 * Revisión general del trabajo realizado durante la semana.
 * Explicación sobre como lanzar la aplicación.
