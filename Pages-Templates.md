@@ -1,0 +1,1 @@
+![](file:///C:/Users/danie/Downloads/WIQ%20Pagina.png)
