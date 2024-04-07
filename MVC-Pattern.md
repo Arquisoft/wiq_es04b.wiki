@@ -1,1 +1,0 @@
-We have implemented the Model-View-Controller (MVC) pattern to implement user interfaces, handle data, and control logic. In this way we separate the concerns between business logic and visual presentation, which allows better organization of work and facilitates code maintenance.
