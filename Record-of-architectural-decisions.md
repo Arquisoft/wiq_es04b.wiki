@@ -10,5 +10,7 @@ We decided to employ a hexagonal architecture because of its focus on separation
 We selected the Data Transfer Object (DTO) pattern due to the ease it gives us to separate the business logic. As it is a pattern that we already knew from other subjects, we were able to implement it in a simple way and take advantage of the separation of responsibilities and compatibility with external interfaces that it offers us.
 # MySQL in production and HSQLDB in local
 # Monolithic architecture
-# Use of trunk based development
+We decided to use the monolithic architecture because of the simplicity it offers us, with all the application components residing in a single code base, but without losing performance. 
+# Use of TBD
+Using trunk-based development allows us to merge small updates frequently, using short-lived branches to iterate quickly. We chose it because it contributed a lot to us for continuous delivery and collaboration
 # Questions refreshing
