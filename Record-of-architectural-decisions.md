@@ -9,8 +9,10 @@ We decided to employ a hexagonal architecture because of its focus on separation
 # DTO Pattern
 We selected the Data Transfer Object (DTO) pattern due to the ease it gives us to separate the business logic. As it is a pattern that we already knew from other subjects, we were able to implement it in a simple way and take advantage of the separation of responsibilities and compatibility with external interfaces that it offers us.
 # MySQL in production and HSQLDB in local
+We made the decision to use the MySql database for production and HSQLDB for local work. MySQL because we have a strong entity structure, and in production because it is faster. On the other hand, HSQLDB is easier to deploy locally, which saves us a lot of time for testing.
 # Monolithic architecture
 We decided to use the monolithic architecture because of the simplicity it offers us, with all the application components residing in a single code base, but without losing performance. 
 # Use of TBD
 Using trunk-based development allows us to merge small updates frequently, using short-lived branches to iterate quickly. We chose it because it contributed a lot to us for continuous delivery and collaboration
 # Questions refreshing
+Every time the application is started, the questions are refreshed. We decided to do it this way so that there is no continuous consumption of resources and requests to the wikidata service, thus improving performance.
