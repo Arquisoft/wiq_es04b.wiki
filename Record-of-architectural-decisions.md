@@ -12,7 +12,7 @@ We selected the Data Transfer Object (DTO) pattern due to the ease it gives us t
 We made the decision to use the MySql database for production and HSQLDB for local work. MySQL because we have a strong entity structure, and in production because it is faster. On the other hand, HSQLDB is easier to deploy locally, which saves us a lot of time for testing.
 # Monolithic architecture
 We decided to use the monolithic architecture because of the simplicity it offers us, with all the application components residing in a single code base, but without losing performance. 
-# Use of TBD
-Using trunk-based development allows us to merge small updates frequently, using short-lived branches to iterate quickly. We chose it because it contributed a lot to us for continuous delivery and collaboration
+# Use of Gitflow
+Using gitflow model allows us to merge small updates frequently, using short-lived branches to iterate quickly in the develop branch, and when the app has the features we want for a release, we merge it into main. We chose it because it contributed a lot to us for continuous delivery and collaboration
 # Questions refreshing
-Every time the application is started, the questions are refreshed. We decided to do it this way so that there is no continuous consumption of resources and requests to the wikidata service, thus improving performance.
+Every time the application is started, the questions are refreshed, and every 24h after startup. We decided to do it this way so that there is no continuous consumption of resources and requests to the wikidata service, thus improving performance. The refreshing also makes sure that questions are always up-to-date, meaning that new data that is fed into wikidata, world events, or other possible causes of data changes are accounted for.
